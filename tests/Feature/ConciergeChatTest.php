@@ -330,6 +330,18 @@ class ConciergeChatTest extends TestCase
         $this->assertStringNotContainsString('+6281234', $prompt);
     }
 
+    public function test_the_concierge_knows_the_real_treatment_names_without_a_tool_call(): void
+    {
+        $this->spa->treatments()->create(['name' => 'Hidden Item', 'slug' => 'hidden-item', 'category' => 'massage', 'price' => 32000, 'contraindications' => ['milk'], 'tags' => ['vegetarian'], 'is_active' => false]);
+        $this->fakeReply();
+
+        $this->postJson('/demo/concierge/message', ['guest_token' => $this->startConversation(), 'message' => 'What do you offer?'])->assertOk();
+
+        $prompt = $this->systemPromptOfLastRequest();
+        $this->assertStringContainsString('Treatments (use these names and slugs): Spa Latte (spa-latte)', $prompt);
+        $this->assertStringNotContainsString('Hidden Item', $prompt);
+    }
+
     public function test_unknown_items_and_invalid_scenes_are_not_trusted(): void
     {
         $this->fakeReply();
