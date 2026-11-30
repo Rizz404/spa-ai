@@ -34,16 +34,16 @@ return [
     |
     */
 
-    'avatar_image' => 'images/spa/concierge.png',
+    'avatar_image' => 'images/spa/concierge.webp',
 
     'scenes' => [
-        'home' => ['image' => 'images/spa/sanctuary.png', 'character' => 'images/spa/concierge.png', 'focus' => 'center', 'focusMobile' => '65% center', 'anchor' => 'right', 'text' => 'top'],
-        'treatments' => ['image' => 'images/spa/treatment.png', 'character' => 'images/spa/concierge.png', 'focus' => 'center', 'focusMobile' => '65% center', 'anchor' => 'right', 'text' => 'top'],
-        'rooms' => ['image' => 'images/spa/room.png', 'character' => 'images/spa/concierge.png', 'focus' => 'center', 'focusMobile' => '65% center', 'anchor' => 'right', 'text' => 'top'],
-        'facilities' => ['image' => 'images/spa/garden.png', 'character' => 'images/spa/concierge.png', 'focus' => 'center', 'focusMobile' => '65% center', 'anchor' => 'right', 'text' => 'top'],
-        'info' => ['image' => 'images/spa/sanctuary.png', 'character' => 'images/spa/concierge.png', 'focus' => 'center', 'focusMobile' => '65% center', 'anchor' => 'right', 'text' => 'top'],
-        'staff' => ['image' => 'images/spa/sanctuary.png', 'character' => 'images/spa/concierge.png', 'focus' => 'center', 'focusMobile' => '65% center', 'anchor' => 'right', 'text' => 'top'],
-        'reservation' => ['image' => 'images/spa/room.png', 'character' => 'images/spa/concierge.png', 'focus' => 'center', 'focusMobile' => '65% center', 'anchor' => 'right', 'text' => 'top'],
+        'home' => ['image' => 'images/spa/sanctuary.webp', 'character' => 'images/spa/concierge.webp', 'focus' => 'center', 'focusMobile' => '65% center', 'anchor' => 'right', 'text' => 'top'],
+        'treatments' => ['image' => 'images/spa/treatment.webp', 'character' => 'images/spa/concierge.webp', 'focus' => 'center', 'focusMobile' => '65% center', 'anchor' => 'right', 'text' => 'top'],
+        'rooms' => ['image' => 'images/spa/room.webp', 'character' => 'images/spa/concierge.webp', 'focus' => 'center', 'focusMobile' => '65% center', 'anchor' => 'right', 'text' => 'top'],
+        'facilities' => ['image' => 'images/spa/garden.webp', 'character' => 'images/spa/concierge.webp', 'focus' => 'center', 'focusMobile' => '65% center', 'anchor' => 'right', 'text' => 'top'],
+        'info' => ['image' => 'images/spa/sanctuary.webp', 'character' => 'images/spa/concierge.webp', 'focus' => 'center', 'focusMobile' => '65% center', 'anchor' => 'right', 'text' => 'top'],
+        'staff' => ['image' => 'images/spa/sanctuary.webp', 'character' => 'images/spa/concierge.webp', 'focus' => 'center', 'focusMobile' => '65% center', 'anchor' => 'right', 'text' => 'top'],
+        'reservation' => ['image' => 'images/spa/room.webp', 'character' => 'images/spa/concierge.webp', 'focus' => 'center', 'focusMobile' => '65% center', 'anchor' => 'right', 'text' => 'top'],
     ],
 
     'scene_artwork' => [
